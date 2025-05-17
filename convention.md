@@ -15,7 +15,7 @@
 - Auto Rename Tag
 - Live Server
  
-## 2. Python 코딩 스타일 가이드
+## 2. Python 코딩 스타일 가이드/ (블랙포메터 이용가능)
  
 Python 코드를 작성할 때는 PEP 8 스타일 가이드를 따릅니다.
  
